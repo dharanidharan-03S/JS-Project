@@ -1,8 +1,3 @@
-window.addEventListener("pageshow", (event) => {
-    if (event.persisted) {
-        window.location.reload();
-    }
-});
 let emailInputElement=document.querySelector(".emailinput");
 let passwordInputElement=document.querySelector(".passwordinput");
 let signupButtonElement=document.querySelector(".signupbutton");
@@ -10,6 +5,8 @@ let emailNotFoundElement=document.querySelector(".emailnotfound")
 let wrongPasswordElement=document.querySelector(".wrongpassword")
 let usersDetailsArray=JSON.parse(localStorage.getItem("usersDetails"));
 
+emailInputElement.value = "";
+passwordInputElement.value = "";
 
 function passwordDecryption(password){
     let encryptedPassword="";
