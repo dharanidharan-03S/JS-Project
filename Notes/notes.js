@@ -540,6 +540,7 @@ let logoutElement=document.querySelector(".logout");
 logoutElement.addEventListener("click",()=>{
     localStorage.setItem("signIn",false);
     window.location.href="login.html";
+    window.location.reload();
 })
 
 
