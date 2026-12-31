@@ -1,5 +1,5 @@
 if(localStorage.getItem("signIn")==="false"){
-    window.location.href="https://dharanidharans-9mzl75r7-8443.zcodecorp.in/HTML_CSS_DHARANIDHARAN/JS%20project/login.html";
+    window.location.href="login.html";
 }
 const months = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 
