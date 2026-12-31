@@ -1,4 +1,8 @@
-window.location.reload();
+window.addEventListener("pageshow", (event) => {
+    if (event.persisted) {
+        window.location.reload();
+    }
+});
 let emailInputElement=document.querySelector(".emailinput");
 let passwordInputElement=document.querySelector(".passwordinput");
 let signupButtonElement=document.querySelector(".signupbutton");
