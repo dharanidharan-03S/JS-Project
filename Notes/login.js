@@ -1,3 +1,4 @@
+window.location.reload();
 let emailInputElement=document.querySelector(".emailinput");
 let passwordInputElement=document.querySelector(".passwordinput");
 let signupButtonElement=document.querySelector(".signupbutton");
