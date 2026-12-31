@@ -30,7 +30,7 @@ signupButtonElement.addEventListener("click",(event)=>{
             if(user.password===passwordDecryption(passwordInputElement.value)){
                 localStorage.setItem("signIn",true)
                 localStorage.setItem("emailId",emailInputElement.value);
-                window.location.href="https://dharanidharans-9mzl75r7-8443.zcodecorp.in/HTML_CSS_DHARANIDHARAN/JS%20project/notes.html";
+                window.location.href="notes.html";
             }
             else{
                 if(passwordInputElement.value===""){
