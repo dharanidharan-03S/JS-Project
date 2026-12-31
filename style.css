@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #10101a;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    text-align: center;
+    padding: 70px 20px 40px;
+}
+
+header h1 {
+    font-size: 42px;
+    margin-bottom: 12px;
+    color: #ffffff;
+}
+
+header p {
+    color: #aaaabc;
+    font-size: 16px;
+}
+
+.projects {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 30px 20px;
+    flex: 1;
+}
+
+.project-card {
+    width: 320px;
+    padding: 35px 25px;
+    background: #1c1c2b;
+    border: 1px solid #303044;
+    border-radius: 15px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    border-color: #8b5cf6;
+    box-shadow: 0 10px 30px rgba(139, 92, 246, 0.15);
+}
+
+.project-icon {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.project-card h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.project-card p {
+    color: #aaaabc;
+    line-height: 1.7;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.project-button {
+    display: inline-block;
+    text-decoration: none;
+    background: #8b5cf6;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.project-button:hover {
+    background: #7041d8;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #888899;
+    font-size: 13px;
+}
