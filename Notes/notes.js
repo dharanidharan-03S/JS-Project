@@ -539,7 +539,7 @@ olderButtonElement.addEventListener("click",()=>{
 let logoutElement=document.querySelector(".logout");
 logoutElement.addEventListener("click",()=>{
     localStorage.setItem("signIn",false);
-    window.location.href="https://dharanidharans-9mzl75r7-8443.zcodecorp.in/HTML_CSS_DHARANIDHARAN/JS%20project/login.html";
+    window.location.href="login.html";
 })
 
 
