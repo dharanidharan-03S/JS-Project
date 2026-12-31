@@ -121,7 +121,7 @@ signupButtonElement.addEventListener("click",(event)=>{
         console.log(userDetailsObject);
         usersDetailsArray.push(userDetailsObject);
         localStorage.setItem("usersDetails",JSON.stringify(usersDetailsArray))
-        window.location.href="https://dharanidharans-9mzl75r7-8443.zcodecorp.in/HTML_CSS_DHARANIDHARAN/JS%20project/login.html";
+        window.location.href="login.html";
     }
     else{
         alert("Password do not match")
